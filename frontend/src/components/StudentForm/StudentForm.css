@@ -1,0 +1,194 @@
+/* ===== Modal Overlay ===== */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+  animation: fadeIn 0.25s ease;
+}
+
+/* ===== Modal Container ===== */
+
+.modal-container {
+  background: white;
+  padding: 30px 28px;
+  border-radius: 12px;
+  width: 440px;
+  max-width: 92%;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.18);
+  animation: scaleIn 0.25s ease;
+}
+
+/* ===== Form Header ===== */
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.form-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* ===== Close Button ===== */
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #6b7280;
+  transition: color 0.2s ease;
+}
+
+.close-btn:hover {
+  color: #111827;
+}
+
+/* ===== Form Layout ===== */
+
+.student-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Label ===== */
+
+.form-label {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+/* ===== Inputs ===== */
+
+.student-form input {
+  width: 100%;
+  padding: 11px 12px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.student-form input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.15);
+}
+
+/* ===== Error Message ===== */
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: -10px;
+  margin-bottom: 12px;
+}
+
+/* ===== Buttons Container ===== */
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* ===== Submit Button ===== */
+
+.submit-btn {
+  flex: 1;
+  background: #4f46e5;
+  color: white;
+  padding: 10px 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #4338ca;
+}
+
+/* ===== Clear Button ===== */
+
+.clear-btn {
+  flex: 1;
+  background: #f3f4f6;
+  color: #374151;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.clear-btn:hover {
+  background: #e5e7eb;
+}
+
+/* ===== Cancel Button (Edit Mode) ===== */
+
+.cancel-btn {
+  flex: 1;
+  background: #ef4444;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.cancel-btn:hover {
+  background: #dc2626;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 600px) {
+
+  .modal-container {
+    width: 95%;
+    padding: 24px;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  .submit-btn,
+  .clear-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+
+}
+
+/* ===== Animations ===== */
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
